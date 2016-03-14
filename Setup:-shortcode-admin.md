@@ -86,12 +86,11 @@ protected function _additional_args() {
 
 		// Use if you are not using CMB2 to generate the form fields
 		// 'form_display_callback' => '',
-
-		// Only set if the javascript files cannot be found
-		// 'scripts_url' => '',
 	);
 
 	return $additional_args;
 }
 ```
 Even by overloading this method, since the class is abstracted, you will still need to at minimum set your `fields()` method to an empty method.
+
+If you are having a problem with the Shortcode_Button asset (JS/CSS) URLs being incorrect, you can use the `shortcode_button_assets_url` filter to correct them. The correct URL should look something like this: `YOURSITE.COM/wp-content/plugins/wds-shortcodes/vendor/jtsternberg/shortcode-button/js/shortcode-button.js`. 
