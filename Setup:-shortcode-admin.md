@@ -10,6 +10,7 @@ Since `WDS_Shortcode_Admin` is an abstracted class, you are required to setup th
 
 #### js_button_data()
 
+Below is a sample config for the `js_button_data()` method of your admin class.
 ```php
 /**
  * Sets up the button
@@ -19,9 +20,26 @@ Since `WDS_Shortcode_Admin` is an abstracted class, you are required to setup th
 function js_button_data() {
 	return array(
 		'qt_button_text' => __( 'Quick Tag Button Text', 'textdomain' ),
-		'button_tooltip' => __( 'Visual Button Tooltip', 'textdomain' ),
+		'button_tooltip' => __( 'Visual Button Tooltip', 'textdomain' ), // Also title of the popup
 		'icon'           => 'dashicons-slides',
-		// 'include_close'  => true,
+		'include_close'  => true, // default false - if true, shortcode has closing tag
 	);
 }
 ```
+**Defaults**
+These can be overwritten in your own `js_button_data()` method should you see the need.
+* author - Used by TinyMCE
+* authorurl - Used by TinyMCE
+* infourl - Used by TinyMCE
+* version - Version String
+* l10ncancel - Cancel button text
+* l10ninsert - Insert button text
+
+**Additional Overrides**
+Below are some additional params you can specify should you see the need
+* dialogClass - Change/add-to the popup classes
+* modalHeight - Set the height of the modal - default `auto`
+* width - Sets the width of the modal - default `500`
+
+
+
