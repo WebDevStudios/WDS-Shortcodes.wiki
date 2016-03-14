@@ -70,3 +70,28 @@ function fields( $fields, $button_data ) {
 }
 ```
 Overall, there's nothing fancy going on with fields, it's how you would expect, just an array of CMB2 fields.
+
+### What about non-CMB2 installations?
+If you would like to have your own callbacks, or even your own JavaScript file for a shortcode, you can overload the `_additional_args()` method in your sub-class which by default looks like so:
+
+```php
+protected function _additional_args() {
+
+	// Optional additional parameters
+	$additional_args = array(
+		// Can be a callback or metabox config array
+		'cmb_metabox_config'   => array( $this, 'shortcode_button_cmb_config' ),
+		// Set the conditions of the shortcode buttons
+		'conditional_callback' => array( $this, 'conditional_callback' ),
+
+		// Use if you are not using CMB2 to generate the form fields
+		// 'form_display_callback' => '',
+
+		// Only set if the javascript files cannot be found
+		// 'scripts_url' => '',
+	);
+
+	return $additional_args;
+}
+```
+Even by overloading this method, since the class is abstracted, you will still need to at minimum set your `fields()` method to an empty method.
