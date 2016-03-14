@@ -37,10 +37,12 @@ public function initalize_shortcode_button() {
 	);
 }```   
 
+
 > **NOTE:** If you are using the **plugin generator** you'll want to initialize these in the `hooks()` method, not in the `plugin_classes()` method.
 
 ### The Hooks
 Each parent class has a hooks method, without firing these, the plugin simply won't work. To do this, you will need to fire them, example below:
+
 ```php
 /**
  * Add hooks and filters
