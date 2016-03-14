@@ -7,8 +7,8 @@ The main shortcode file is what determines the output of your shortcode.
 * shortcode()
 
 ### Properties
-* $shortcode - __A string, the shortcode tag.__
-* $atts_defaults - __A key/value paired array of defaults.__
+* $shortcode - _A string, the shortcode tag._
+* $atts_defaults - _A key/value paired array of defaults._
 
 ## Basic Example
 ```php
@@ -48,3 +48,7 @@ public function shortcode() {
 	return $output;
 
 }```
+
+> **NOTE:** This should be inside of your shortcode class.
+
+There are plenty of methods you can override for this specific shortcode as well.
