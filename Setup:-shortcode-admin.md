@@ -38,7 +38,9 @@ Below are some additional params you can specify should you see the need
 * dialogClass - Change/add-to the popup classes
 * modalHeight - Set the height of the modal - default `auto`
 * width - Sets the width of the modal - default `500`
+
 ----------------------
+
 ### fields()
 Example `fields()` method using CMB2 fields.
 ```php
