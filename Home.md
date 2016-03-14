@@ -1,5 +1,3 @@
-Welcome to the WDS-Shortcodes wiki - this wiki is in progress.
-
 ## Getting Started
 
 If you're using our [WordPress Plugin Generator](https://github.com/WebDevStudios/generator-plugin-wp) you're halfway there! So let's get started shall we?
