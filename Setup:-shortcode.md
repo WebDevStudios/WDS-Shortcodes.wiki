@@ -47,7 +47,9 @@ public function shortcode() {
 
 	return $output;
 
-}```
+}
+```   
+
 
 > **NOTE:** This should be inside of your shortcode class.
 
