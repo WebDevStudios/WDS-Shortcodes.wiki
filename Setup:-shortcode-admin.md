@@ -69,3 +69,4 @@ function fields( $fields, $button_data ) {
 	return $fields;
 }
 ```
+Overall, there's nothing fancy going on with fields, it's how you would expect, just an array of CMB2 fields.
