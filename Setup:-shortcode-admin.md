@@ -1,14 +1,12 @@
-## Setting up shortcode-admin
-
 > Your Admin file must extend `WDS_Shortcode_Admin` in order to use all the fancy stuff we have.
 
-### Required Methods
+## Required Methods
 
 Since `WDS_Shortcode_Admin` is an abstracted class, you are required to setup the following methods in your sub-classes:
 * js_button_data()
 * fields()
 
-#### js_button_data()
+### js_button_data()
 
 Below is a sample config for the `js_button_data()` method of your admin class.
 ```php
@@ -41,5 +39,31 @@ Below are some additional params you can specify should you see the need
 * modalHeight - Set the height of the modal - default `auto`
 * width - Sets the width of the modal - default `500`
 
+### fields()
+Example `fields()` method using CMB2 fields.
+```php
+/**
+ * Adds fields to the button modal using CMB2
+ *
+ * @param $fields
+ * @param $button_data
+ *
+ * @return array
+ */
+function fields( $fields, $button_data ) {
+	$fields[] = array(
+		'name' => __( 'Key Field', 'textdomain' ),
+		'desc' => __( 'This is a description, catchy huh!', 'textdomain' ),
+		'type' => 'text',
+		'id'   => 'some_default_key',
+	);
 
+	$fields[] = array(
+		'name' => __( 'Some Image', 'textdomain' ),
+		'type' => 'file',
+		'id'   => 'attachment_image',
+	);
 
+	return $fields;
+}
+```
