@@ -35,7 +35,7 @@ public function initalize_shortcode_button() {
 		self::VERSION,
 		$this->test_shortcode->atts_defaults
 	);
-}```
+}```   
 
 > **NOTE:** If you are using the **plugin generator** you'll want to initialize these in the `hooks()` method, not in the `plugin_classes()` method.
 
