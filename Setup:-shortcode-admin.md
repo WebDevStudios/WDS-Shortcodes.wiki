@@ -26,7 +26,7 @@ function js_button_data() {
 	);
 }
 ```
-**Defaults**
+**Defaults**   
 These can be overwritten in your own `js_button_data()` method should you see the need.
 * author - Used by TinyMCE
 * authorurl - Used by TinyMCE
@@ -35,7 +35,7 @@ These can be overwritten in your own `js_button_data()` method should you see th
 * l10ncancel - Cancel button text
 * l10ninsert - Insert button text
 
-**Additional Overrides**
+**Additional Overrides**   
 Below are some additional params you can specify should you see the need
 * dialogClass - Change/add-to the popup classes
 * modalHeight - Set the height of the modal - default `auto`
