@@ -42,7 +42,7 @@ public function shortcode() {
 		$style = ' style="background-color: ' . $bg_color . '"';
 	}
 
-	$output = '<div class="shortcode-test ' . $extra_class . '"' . $style . '>';
+	$output = '<div class="yourshortcode-test ' . $extra_class . '"' . $style . '>';
 	// Uncomment if you have a closable shortcode (e.g. [yourshortcode]content[/yourshortcode])
 	// $output .= $this->content();
 	$output .= '</div>';
