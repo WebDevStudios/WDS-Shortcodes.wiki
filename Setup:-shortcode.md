@@ -4,7 +4,7 @@ The main shortcode file is what determines the output of your shortcode.
 ## Required Items
 
 ### Methods
-* `shortcode()`
+* `shortcode()` -  **Note:** The html you return in `shortcode()` will be run through `'the_content'` filter, so make sure you do not have any line breaks in your markup, or you may see additional paragraph tags around your shortcode markup.
 
 ### Properties
 * `$shortcode` - _A string, the shortcode tag._
