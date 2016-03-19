@@ -43,7 +43,7 @@ public function shortcode() {
 	}
 
 	$output = '<div class="shortcode-test ' . $extra_class . '"' . $style . '>';
-	// Useful if the shortcode is a closable shortcode.
+	// Uncomment if you have a closable shortcode (e.g. [yourshortcode]content[/yourshortcode])
 	// $output .= $this->content();
 	$output .= '</div>';
 
