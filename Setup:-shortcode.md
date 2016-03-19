@@ -4,11 +4,11 @@ The main shortcode file is what determines the output of your shortcode.
 ## Required Items
 
 ### Methods
-* shortcode()
+* `shortcode()`
 
 ### Properties
-* $shortcode - _A string, the shortcode tag._
-* $atts_defaults - _A key/value paired array of defaults._
+* `$shortcode` - _A string, the shortcode tag._
+* `$atts_defaults` - _A key/value paired array of defaults._
 
 ## Basic Example
 ```php
