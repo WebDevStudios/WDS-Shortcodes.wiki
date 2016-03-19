@@ -16,14 +16,15 @@ The main shortcode file is what determines the output of your shortcode.
  * The Shortcode Tag
  * @var string
  */
-public $shortcode = 'test';
+public $shortcode = 'yourshortcode';
 
 /**
- * Default attributes applied tot he shortcode.
+ * Default attributes applied to the shortcode.
  * @var array
  */
 public $atts_defaults = array(
-	'some_default_key' => 'default value',
+	'extra_class'      => 'large',
+	'background_color' => '#bada55',
 );
 
 /**
@@ -31,22 +32,22 @@ public $atts_defaults = array(
  */
 public function shortcode() {
 
+	// Get our extra_class attribute
+	$extra_class = sanitize_html_class( $this->att( 'extra_class' ) );
+	$style = '';
+
+	// Get/check our background_color attribute
+	if ( $this->att( 'background_color' ) ) {
+		$bg_color = sanitize_text_field( $this->att( 'background_color' ) );
+		$style = ' style="background-color: ' . $bg_color . '"';
+	}
+
+	$output = '<div class="shortcode-test ' . $extra_class . '"' . $style . '>';
 	// Useful if the shortcode is a closable shortcode.
-	// $this->content();
-
-	$our_attribute_value = $this->att( 'some_default_key' );
-
-	// Simple string concatination
-	$output = '<div class="shortcode-test">';
-	$output .= esc_attr( $our_attribute_value );
+	// $output .= $this->content();
 	$output .= '</div>';
 
-	// Or you can get fancy with it.
-	// NOTE: This overrides the previous variable set.
-	$output = sprintf( '<div class="shortcode-test">%1$s</div>', esc_attr( $our_attribute_value ) );
-
 	return $output;
-
 }
 ```   
 
