@@ -3,10 +3,10 @@
 ## Required Methods
 
 Since `WDS_Shortcode_Admin` is an abstracted class, you are required to setup the following methods in your sub-classes:
-* js_button_data()
-* fields()
+* `js_button_data()`
+* `fields()`
 
-### js_button_data()
+### `js_button_data()`
 
 Below is a sample config for the `js_button_data()` method of your admin class.
 ```php
@@ -26,22 +26,22 @@ function js_button_data() {
 ```
 **Defaults**   
 These can be overwritten in your own `js_button_data()` method should you see the need.
-* author - Used by TinyMCE
-* authorurl - Used by TinyMCE
-* infourl - Used by TinyMCE
-* version - Version String
-* l10ncancel - Cancel button text
-* l10ninsert - Insert button text
+* `'author'` - Used by TinyMCE
+* `'authorurl'` - Used by TinyMCE
+* `'infourl'` - Used by TinyMCE
+* `'version'` - Version String
+* `'l10ncancel'` - Cancel button text
+* `'l10ninsert'` - Insert button text
 
 **Additional Overrides**   
 Below are some additional params you can specify should you see the need
-* dialogClass - Change/add-to the popup classes
-* modalHeight - Set the height of the modal - default `auto`
-* width - Sets the width of the modal - default `500`
+* `'dialogClass'` - Change/add-to the popup classes
+* `'modalHeight'` - Set the height of the modal - default `auto`
+* `'width'` - Sets the width of the modal - default `500`
 
 ----------------------
 
-### fields()
+### `fields()`
 Example `fields()` method using CMB2 fields.
 ```php
 /**
