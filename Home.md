@@ -61,3 +61,5 @@ public function hooks() {
 	$this->test_shortcode_admin->hooks();
 }
 ```
+
+**Hint:** If you're looking to get a head start, check out the demo plugin, "[Cool Shortcode](https://github.com/jtsternberg/Cool-Shortcode)".
